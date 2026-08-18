@@ -1,3 +1,0 @@
-Project stepik
-python
-Github
